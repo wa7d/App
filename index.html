@@ -1,0 +1,1343 @@
+<!doctype html>
+<html>
+	<head>
+		<meta charset="utf-8">
+        <!--<meta http-equiv="refresh" content="10;URL=http://localhost/bb/webmobile/index.html">-->
+
+		<meta name="viewport" content="width=device-width,initial-scale=1">
+		<title>Login</title>
+        <link rel="apple-touch-icon-precomposed" sizes="57x57" href="mark.png" />
+<link rel="apple-touch-icon-precomposed" sizes="72x72" href="mark.png" />
+<link rel="apple-touch-icon-precomposed" sizes="114x114" href="mark.png" />
+<link rel="apple-touch-icon-precomposed" sizes="144x144" href="mark.png"    />
+<link rel="stylesheet" href="themes/Bootstrap.css">
+		<link rel="stylesheet" href="themes/jquery.mobile.structure-1.4.0.min.css" />
+		<link rel="stylesheet" href="themes/jquery.mobile.icons.min.css" />
+		<link rel="stylesheet" href="themes/g.css" />
+         <script src="themes/jquery-1.8.2.min.js"></script>
+		<script src="themes/jquery.mobile-1.4.0.min.js"></script>
+	   <!--	<script src="themes/jquery.checknet-1.6.min.js"></script>      -->
+        <script src="SpryAssets/SpryValidationTextField.js" type="text/javascript"></script>
+<link href="SpryAssets/SpryValidationTextField.css" rel="stylesheet" type="text/css">
+
+		     <script type="text/javascript">
+function showAndroidToast(toast) {
+        Android.showToast(toast);
+    }
+
+     function showAndroidToast2(toast) {
+        Android.showToast(toast);
+        }
+         function showAndroidToast3(toast) {
+         Android.showToast(toast);
+
+    }
+     function showAndroidToast4(toast) {
+               Android.showToast(toast);
+
+    }
+     function showAndroidToast5(toast) {
+               Android.showToast(toast);
+
+    }
+     function showAndroidToast6(toast) {
+               Android.showToast(toast);
+
+    }
+     function showAndroidToast7(toast) {
+               Android.showToast(toast);
+
+    }
+     function showAndroidToast8(toast) {
+               Android.showToast(toast);
+
+    }
+      function showAndroidToast9(toast) {
+               Android.showToast(toast);
+
+    } function showAndroidToast10(toast) {
+               Android.showToast(toast);
+
+    }
+</script>
+   <script type="text/javascript">
+    function showAndroidToast(toast) {
+        Android.showToast(toast);
+    }
+
+     function showAndroidToast2(toast) {
+        Android.showToast(toast);
+    }
+</script>
+<!--
+<script type="text/javascript">
+function checkconnection() {
+var status = navigator.onLine;
+if (status) {
+ notif({
+				type: "success",
+				msg: "مرحبا بك.",
+                width:200,
+				position: "center"
+			});
+
+                    StatusBar.overlaysWebView(true);
+} else {
+ notif({
+				type: "error",
+				msg: "لا يوجد اتصال بالانترنت",
+                autohide: true,
+                width:200,
+				position: "center"
+
+			});
+                        $("#go2").hide();
+                        $("#go").hide();
+
+            }
+}
+</script>
+<script type="text/javascript">
+    var online = window.navigator.onLine;
+    if (!online) {
+        notif({
+				type: "error",
+				msg: "لا يوجد اتصال بالانترنت",
+                autohide: true,
+                width:200,
+				position: "center"
+
+			});
+                        $("#go").hide();    $("#go2").hide();
+
+    }
+    function checkInternet() {
+        var online = window.navigator.onLine;
+        if (!online) {
+            notif({
+				type: "error",
+				msg: "لا يوجد اتصال بالانترنت",
+                autohide: true,
+                width:200,
+				position: "center"
+
+			});
+                        $("#go").hide();    $("#go2").hide();
+        }
+    }
+
+
+       var u =1;
+if (typeof jQuery !='undefined'){u = 2 ;}
+if (u == 1 ){ notif({
+				type: "error",
+				msg: "لا يوجد اتصال بالانترنت",
+                autohide: true,
+                width:200,
+				position: "center"
+
+			});
+                        $("#go").hide();    $("#go2").hide();
+
+}
+</script>
+                                              <script>
+function alphanumeric(inputtxt)
+{
+var letters = /^[0-9]+$/;
+if(inputtxt.value.match(letters))
+{
+notif({
+				type: "info",
+				msg: "ارقام فقط",
+                autohide: true,
+                width:200,
+				position: "center"
+
+			});
+document.form1.studentname.focus();
+return true;
+}
+else
+{
+notif({
+				type: "error",
+				msg: "قم بادخال ارقام فقط",
+                autohide: true,
+                width:200,
+				position: "center"
+
+			});
+return false;
+}
+}
+
+
+                                                         </script>
+<script src="themes/notifIt.js" type="text/javascript"></script>
+<link href="themes/notifIt.css" type="text/css" rel="stylesheet">
+-->
+   	<style>
+     body {
+    font-weight: bold;
+    color: brown  rgba(0, 0, 0, 0.4);
+    background-color: orange;
+	background:url(03-l.jpg) no-repeat center center fixed;
+    	-webkit-background-size: cover;
+  	-moz-background-size: cover;
+  	-o-background-size: cover;
+  	background-size: cover;
+  	overflow-x: hidden;
+      font-weight: bold      ;
+	  rgba(0, 0, 0, 0.4);
+	  color:#FFF;
+
+
+}
+.ui-body-w {
+    font-weight: bold;
+    color: brown  rgba(0, 0, 0, 0.4);
+    background-color: orange;
+	background:url(03-l.jpg) no-repeat center center fixed;
+    	-webkit-background-size: cover;
+  	-moz-background-size: cover;
+  	-o-background-size: cover;
+  	background-size: cover;
+  	overflow-x: hidden;
+      font-weight: bold      ;
+	  rgba(0, 0, 0, 0.4);
+	  color:#FFF;
+
+}
+#t a:hover{
+		background:url(08.jpg);
+		color:#FFF;
+
+	background-color:#999;  rgba(0, 0, 0, 0.4);}
+#he{
+	float:!important;
+width:245px;}
+               #aaa{
+                  border-radius: 2em;
+               }
+
+               .ui-block-b a , .ui-block-d a{
+
+                                border: 4px solid black;
+
+border-style: inset   ;
+border-width: 2.5px;    border-color:  black white white black ;
+  font-family: "MS Sans Serif", sans-serif   ;
+}
+
+
+                   .show-page-loading-msg{
+                      border-style: outset ;
+border-width: 0px;    border-color:  #66CCFF gray white black ;
+                                        border-radius: 0em;
+
+                   }
+                  .st{
+                  border-style: inset  ;
+                 border-color:#000;
+border-width: 2.5px;
+border-radius: 2em;
+  text-align: center;
+
+}
+                  .st a{
+                  border-style: inset  ;
+border-width: 2.5px;
+border-radius: 2em;
+                  }
+
+                iframe{
+                   width:100%;
+border-style: outset ;
+border-width: 1px;
+border-radius: 2em;                }
+
+a{
+  font-size: 12pt     ;
+}
+
+
+		</style>
+        	<script type="text/javascript">
+			var buzz = new Audio();
+			buzz.src = "click.mp3";
+function MM_preloadImages() { //v3.0
+  var d=document; if(d.images){ if(!d.MM_p) d.MM_p=new Array();
+    var i,j=d.MM_p.length,a=MM_preloadImages.arguments; for(i=0; i<a.length; i++)
+    if (a[i].indexOf("#")!=0){ d.MM_p[j]=new Image; d.MM_p[j++].src=a[i];}}
+}
+
+function MM_swapImgRestore() { //v3.0
+  var i,x,a=document.MM_sr; for(i=0;a&&i<a.length&&(x=a[i])&&x.oSrc;i++) x.src=x.oSrc;
+}
+
+function MM_findObj(n, d) { //v4.01
+  var p,i,x;  if(!d) d=document; if((p=n.indexOf("?"))>0&&parent.frames.length) {
+    d=parent.frames[n.substring(p+1)].document; n=n.substring(0,p);}
+  if(!(x=d[n])&&d.all) x=d.all[n]; for (i=0;!x&&i<d.forms.length;i++) x=d.forms[i][n];
+  for(i=0;!x&&d.layers&&i<d.layers.length;i++) x=MM_findObj(n,d.layers[i].document);
+  if(!x && d.getElementById) x=d.getElementById(n); return x;
+}
+
+function MM_swapImage() { //v3.0
+  var i,j=0,x,a=MM_swapImage.arguments; document.MM_sr=new Array; for(i=0;i<(a.length-2);i+=3)
+   if ((x=MM_findObj(a[i]))!=null){document.MM_sr[j++]=x; if(!x.oSrc) x.oSrc=x.src; x.src=a[i+2];}
+}
+function MM_setTextOfLayer(objId,x,newText) { //v9.0
+  with (document) if (getElementById && ((obj=getElementById(objId))!=null))
+    with (obj) innerHTML = unescape(newText);
+}
+            </script>
+	</head>
+	<body  onload="checkconnection()" onlclick="checkInternet()">
+                     <!--     <div  data-role="page" id="pvrs"  style="
+    font-weight: bold;
+    color: brown  rgba(0, 0, 0, 0.4);
+    background-color: #030;
+	background:url(03-l.jpg) no-repeat center center fixed;
+    	-webkit-background-size: cover;
+  	-moz-background-size: cover;
+  	-o-background-size: cover;
+  	background-size: cover;
+  	overflow-x: hidden;
+      font-weight: bold      ;
+	  rgba(0, 0, 0, 0.4);
+	  color:#FFF;
+      display:none;
+
+
+ ">
+                   <div data-role="content">
+
+<br>
+
+				              <h3 align="center"></h3>
+                                         <a align="center"  date-theme="a"  data-role="button" style=" border-radius: 2em; " >
+                                        <img class ="mg" src="name1.png"   width="70%"/>    </a> <br />
+
+
+
+
+    			<h3 align="center" date-theme="a"  >
+                <a href="#pageone"class="st"  style=" border-radius: 2em; "  data-transition="none" data-role="button" data-theme="h" class="d">
+
+                 <img src="templatemo_logo.png" width="108" height="108" align="middle" style=" border-radius: 1em; "  class="mg2" /> </a></h3><br>
+
+                              <fieldset class="ui-grid-a">
+        <div class="ui-block-a"> <a href="#pageone" data-role="button" data-theme="a" data-transition="none"  class="st"  style=" border-radius: 2em; "> English
+
+        </a></div>
+        <div class="ui-block-b"><a href="#pageone" data-transition="none"  class="st"  data-role ="button"  data-theme="a"  style=" border-radius: 2em;    "  rel='external' >عربي
+
+        </a></div>
+      </fieldset>
+
+        <table width="99%" align="left" cellpadding="0" onKeyPress="buzz.play()" cellspacing="3"  id="t1">
+
+
+  <tr>
+    <td><a href="https://www.facebook.com/" class="st" id="aa"data-theme="h" onClick="MM_setTextOfLayer('pageone','','   &lt;br /&gt;       &lt;br /&gt;       &lt;br /&gt;       &lt;br /&gt;       &lt;br /&gt;\n   &lt;h3 class=&quot;ui-bar-d&quot;  align=&quot;center&quot;&gt;   &lt;br /&gt;       &lt;br /&gt;    يرجى الانتظار    &lt;br /&gt;       &lt;br /&gt;    &lt;/h3&gt;\n			  \n')"  data-theme="a" data-role="button" style=" border-radius: 2em; border-style: outset; font-size: 14px     ;   "><img src="images/g/fb.png" height="60" width="47"/></a></td>
+
+
+        <td><a href="https://www.youtube.com/" id="aa"  class="st" data-theme="h" onClick="MM_setTextOfLayer('pageone','','   &lt;br /&gt;       &lt;br /&gt;       &lt;br /&gt;       &lt;br /&gt;       &lt;br /&gt;\n   &lt;h3 class=&quot;ui-bar-d&quot;  align=&quot;center&quot;&gt;   &lt;br /&gt;       &lt;br /&gt;    يرجى الانتظار    &lt;br /&gt;       &lt;br /&gt;    &lt;/h3&gt;\n			  \n')" data-theme="a" data-role="button" style=" border-radius: 2em; border-style: outset; font-size: 14px     ;   "><img src="images/g/youtube6.png" height="60" width="47"/></a></td>
+
+    <td><a href="https://twitter.com/" id="aa"data-theme="h" class="st" onClick="MM_setTextOfLayer('pageone','','   &lt;br /&gt;       &lt;br /&gt;       &lt;br /&gt;       &lt;br /&gt;       &lt;br /&gt;\n   &lt;h3 class=&quot;ui-bar-d&quot;  align=&quot;center&quot;&gt;   &lt;br /&gt;       &lt;br /&gt;    يرجى الانتظار    &lt;br /&gt;       &lt;br /&gt;    &lt;/h3&gt;\n			  \n')" data-theme="a" data-role="button" style=" border-radius: 2em; border-style: outset; font-size: 14px     ;   "><img src="images/g/twitter5.png" height="60" width="47"/></a></td>
+  </tr>
+
+</table>
+
+ </div>
+                        <br>
+                             </div>   -->
+
+<div data-role="page" data-theme="" id="pageone" onMouseDown="buzz.play()" style="
+    font-weight: bold;
+    color: brown  rgba(0, 0, 0, 0.4);
+    background-color: #030;
+	background:url(ab.png) no-repeat center center fixed;
+    	-webkit-background-size: cover;
+  	-moz-background-size: cover;
+  	-o-background-size: cover;
+  	background-size: cover;
+  	overflow-x: hidden;
+      font-weight: bold      ;
+      rgba(0, 0, 0, 0.4);
+	  color:#FFF;
+
+
+ ">
+
+
+			<div data-role="content" class ="ui-body-w" data-theme="a" align="center">
+
+                                    <a align="center"  date-theme="h"  style="background:rgba(255, 255, 255, 0.4);  border-radius: 1em;  "   data-role="button" style=" border-radius: 2em; " >
+                                        <img class ="mg" src="1-7.png"   width="70%"/>    </a>
+
+
+
+    <fieldset class="ui-grid-a">
+        <div class="ui-block-d" style="width:33%;"><a href="https://wa7dtechnology.com/sm/app/redirect.php" rel='external' data-role ="button" data-transition="none" data-theme="a"  style=" border-radius: 2em; font-size: 12px;   " class="show-page-loading-msg"  data-textonly="true" data-textvisible="true" data-msgtext="يرجى الانتظار" class="st"  onClick="showAndroidToast('يرجى الانتظار!')"  > الطالب<br>
+        <img src='images/sd.gif' width="40" height="40" style=" border-radius: 2em;" />
+        </a></div>
+        <div class="ui-block-d" style="width:33%;"><a href="https://wa7dtechnology.com/sm/app/soon.php" rel='external' data-transition="none"  data-role ="button"  data-theme="h"  style=" border-radius: 2em; font-size: 12px     ;    " class="show-page-loading-msg"  data-textonly="true" data-textvisible="true" data-msgtext="يرجى الانتظار" class="st" >تعليمي<br>
+                <img src='images/rTLnnLByc.gif' width="40" height="40" style="border-radius: 0.5em;" />
+
+        </a></div>
+             <div class="ui-block-d" style="width:33%;"><a href="#aa"  class="show-page-loading-msg"  data-textonly="true" data-textvisible="true" data-msgtext="يرجى الانتظار" data-role ="button" data-transition="none" data-theme="a"  style=" border-radius: 2em; border-style: outset;font-size: 12px     ;   " class="st" >   عنا <br>
+        <img src='images/g/about4.png'  width="40" height="40"  />
+        </a></div>
+      </fieldset>
+
+
+                        <fieldset class="ui-grid-a">
+
+
+      </fieldset>
+
+
+                        <fieldset class="ui-grid-a">  <!--http://sroh0majd.com/2a/-->
+        <div class="ui-block-d" style="width:33%;"><a href="https://wa7dtechnology.com/sm/app/active.php" rel='external'  class="show-page-loading-msg"  data-textonly="true" data-textvisible="true" data-msgtext="يرجى الانتظار"  rel='external' data-role ="button" data-transition="none" data-theme="h"  style=" border-radius: 2em; font-size: 12px     ;   " class="st" >الانشطة <br>
+        <img src='images/g/magazine-128.png' width="50" height="50" />
+        </a></div>
+        <div class="ui-block-d" style="width:33%;"><a href="https://wa7dtechnology.com/sm/app/edcutions.php" rel='external' data-transition="none"  class="show-page-loading-msg"  data-textonly="true" data-textvisible="true" data-msgtext="يرجى الانتظار" rel='external'  data-role ="button"  data-theme="a"  style=" border-radius: 2em; font-size: 12px     ;   " class="st" >المناهج<br>
+                <img src='images/g/my-documents.png' width="50" height="50" />
+
+        </a></div>
+       <div class="ui-block-d" style="width:33%;"><a href="https://wa7dtechnology.com/sm/app/mag.php" rel='external' data-transition="none"  class="show-page-loading-msg"  data-textonly="true" data-textvisible="true" data-msgtext="يرجى الانتظار" data-role ="button"  data-theme="h"  style=" border-radius: 2em;border-style: outset; font-size: 12px     ;   " class="st" >المجلة<br>
+                <img src='images/g/book.png'  width="50" height="50"  />
+
+        </a></div>
+      </fieldset>
+
+            <fieldset class="ui-grid-a">
+
+
+      </fieldset>
+
+
+
+ <fieldset class="ui-grid-a">
+
+  <div class="ui-block-d" style="width:33%;"><a href="https://wa7dtechnology.com/sm/app/picss.php" class="st" rel='external' style=" border-radius: 2em; font-size: 12px     ;  "  data-role ="button"  data-transition="none"class="show-page-loading-msg"  data-textonly="true" data-textvisible="true" data-msgtext="يرجى الانتظار"  data-theme="a"> مكتبة الصور <br>
+         <img src="images/g/p1.png" width="50" height="50"  />
+    </a></div>
+        <div class="ui-block-d" style="width:33%;"><a href="#pagetwo" data-role ="button" data-transition="none" data-theme="h"  style=" border-radius: 2em; border-style: outset; font-size: 12px     ;   " class="st" >  تواصل معنا <br>
+        <img src='images/g/call2.png' width="50" height="50" />
+        </a></div>
+        <div class="ui-block-d" style="width:33%;"><a href="#1g" data-transition="none"  data-role ="button"  data-theme="a"  style=" border-radius: 2em; border-style: outset; font-size: 12px     ;   " class="st" >حول <br>&nbsp;  <br>
+                <img src='sm.png' width="100%" height="35" /> <br>
+
+        </a></div>
+      </fieldset>
+
+
+                   <fieldset class="ui-grid-a">
+
+
+      </fieldset>
+
+              <fieldset class="ui-grid-a" style="display: nonce">
+
+
+<div class="ui-block-d" style="width:33%;"><a href="https://www.facebook.com/" class="ui-bar-b" id="aa" onClick="MM_setTextOfLayer('pageone','','   &lt;br /&gt;       &lt;br /&gt;       &lt;br /&gt;       &lt;br /&gt;       &lt;br /&gt;\n   &lt;h3 class=&quot;ui-bar-d&quot;  align=&quot;center&quot;&gt;   &lt;br /&gt;       &lt;br /&gt;    يرجى الانتظار    &lt;br /&gt;       &lt;br /&gt;    &lt;/h3&gt;\n			  \n')"  data-theme="h" data-role="button" style=" border-radius: 2em; border-style: outset; font-size: 14px     ;   "><img src="images/g/fb.png" height="60" width="50"/></a></div>
+
+        <div class="ui-block-d" style="width:33%;"><a href="https://www.youtube.com/" id="aa"  class="ui-bar-b aa" onClick="MM_setTextOfLayer('pageone','','   &lt;br /&gt;       &lt;br /&gt;       &lt;br /&gt;       &lt;br /&gt;       &lt;br /&gt;\n   &lt;h3 class=&quot;ui-bar-d&quot;  align=&quot;center&quot;&gt;   &lt;br /&gt;       &lt;br /&gt;    يرجى الانتظار    &lt;br /&gt;       &lt;br /&gt;    &lt;/h3&gt;\n			  \n')" data-theme="h" data-role="button" style=" border-radius: 2em; border-style: outset; font-size: 14px     ;   "><img src="images/g/youtube6.png" height="60" width="50"/></a></div>
+
+    <div class="ui-block-d" style="width:33%;"><a href="https://twitter.com/" id="aa" class="ui-bar-b aa" onClick="MM_setTextOfLayer('pageone','','   &lt;br /&gt;       &lt;br /&gt;       &lt;br /&gt;       &lt;br /&gt;       &lt;br /&gt;\n   &lt;h3 class=&quot;ui-bar-d&quot;  align=&quot;center&quot;&gt;   &lt;br /&gt;       &lt;br /&gt;    يرجى الانتظار    &lt;br /&gt;       &lt;br /&gt;    &lt;/h3&gt;\n			  \n')" data-theme="h" data-role="button" style=" border-radius: 2em; border-style: outset; font-size: 14px     ;   "><img src="images/g/twitter5.png" height="60" width="50"/></a></div>
+
+             </fieldset>
+
+
+
+		  </div>
+
+	</div>
+
+
+
+
+
+
+    <div data-role="page" data-theme=""  id="aa"  clasfs="ui-body-w" align="center" onKeyPress="buzz.play()"  style="
+    font-weight: bold;
+    color: brown  rgba(0, 0, 0, 0.4);
+    background-color: #030;
+	background:url(03-l.jpg) no-repeat center center fixed;
+    	-webkit-background-size: cover;
+  	-moz-background-size: cover;
+  	-o-background-size: cover;
+  	background-size: cover;
+  	overflow-x: hidden;
+      font-weight: bold      ;
+	  rgba(0, 0, 0, 0.4);
+	  color:#FFF;
+
+
+ ">
+		  <div data-role="header" data-position="inline">
+			  <img src="images/g/about4.png" width="128" height="128" align="middle"   />
+   </div>
+			<div data-role="content" class ="ui-body-w" data-theme="c" align="center">
+
+
+
+    <br>
+
+   <fieldset class="ui-grid-a">
+        <div class="ui-block-d" style="width:33%;"><a href="https://wa7dtechnology.com/sm/app/picss.php"  rel='external' class="show-page-loading-msg"  data-textonly="true" data-textvisible="true" data-msgtext="يرجى الانتظار" data-role ="button" data-transition="none" data-theme="a"  style=" border-radius: 2em; border-style: outset;font-size: 12px     ;   "> مبدعون <br>
+        <img src='images/g/ab.png'  width="50" height="50"  style=" border-radius: 2em; " />
+        </a></div>
+        <div class="ui-block-d" style="width:33%;"><a href="https://wa7dtechnology.com/sm/mod/" rel='external' data-transition="none"  class="show-page-loading-msg"  data-textonly="true" data-textvisible="true" data-msgtext="يرجى الانتظار" data-role ="button"  data-theme="g"  style=" border-radius: 2em;border-style: outset; font-size: 12px     ;   ">المعلم<br>
+                <img src='images/g/book.png'  width="50" height="50"  />
+
+        </a></div>
+
+        <div class="ui-block-d" style="width:33%;"><a href="#p5" data-role ="button" data-transition="none" data-theme="a"  style=" border-radius: 2em; border-style: outset; font-size: 12px     ;   "> المميزات <br>
+        <img src='images/g/cpu4.png' width="50" height="50" />
+        </a></div>
+      </fieldset>
+
+               <fieldset class="ui-grid-a">
+
+        <div class="ui-block-d" style="width:33%;"><a href="#p2" data-transition="none"  data-role ="button"  data-theme="a"  style=" border-radius: 2em; border-style: outset; font-size: 12px     ;   ">كلمه الادارة<br>
+                <img src='images/g/news1.png' width="50" height="50" />
+
+        </a></div>
+
+        <div class="ui-block-d" style="width:33%;"><a href="https://wa7dtechnology.com/sm/app/news3.php" rel='external' data-role ="button" data-transition="none" data-theme="g"  style=" border-radius: 2em; border-style: outset; font-size: 12px     ;   "> الاخبار <br>
+        <img src='images/g/newss.jpg' width="50" height="50"  style=" border-radius: 1em; " />
+        </a></div>
+        <div class="ui-block-d" style="width:33%;"><a href="#p3" data-transition="none"  data-role ="button"  data-theme="a"  style=" border-radius: 2em; border-style: outset; font-size: 12px     ;   ">عن المدرسة <br>
+                <img src='images/g/about4.png' width="50" height="50" />
+
+        </a></div>
+      </fieldset>
+
+                 	<a href="#pageone" data-rel="back" class ="st"  style=" border-radius: 1em; " data-role="button" data-icon="back" data-theme="g">Back</a>
+		  </div>
+
+	</div>
+
+
+
+
+
+
+ <div data-role="page" data-theme=""  id="pagetwo"  clasfs="ui-body-w" align="center" onKeyPress="buzz.play()"  style="
+    font-weight: bold;
+    color: brown  rgba(0, 0, 0, 0.4);
+    background-color: #030;
+	background:url(03-l.jpg) no-repeat center center fixed;
+    	-webkit-background-size: cover;
+  	-moz-background-size: cover;
+  	-o-background-size: cover;
+  	background-size: cover;
+  	overflow-x: hidden;
+      font-weight: bold      ;
+	  rgba(0, 0, 0, 0.4);
+	  color:#FFF;
+
+
+ ">
+		  <div data-role="header" data-position="inline">
+			  <img src="images/call.jpg" width="128" height="128" align="middle"  class ="st" />
+   </div>
+			<div data-role="content" class ="ui-body-w" data-theme="c" align="center">
+
+
+
+    <br>
+
+				<p>
+
+              <div data-role="collapsible"  data-collapsed-theme="g" data-collapsed-icon="info" data-expanded-icon="phone" data-collapsed="false" class ="st" >
+          <h3 class="ui-bar-g"  data-icon="info" align="center">   Our Info <br /></h3>
+          <p align="right" dir="rtl">
+<b>عنواننا : الجمهورية اليمنية صنعاء <br>دار سلم جوار   </b><br><hr />
+<b>هاتف : 00000000</b><br>
+<strong><u>my school@gmail.com</u></strong><br>
+	<a href="https://wa7dtechnology.com" class ="st"  style=" border-radius: 2em; font-size:12px; " data-role="button" data-icon="home" data-theme="d">https://wa7dtechnology.com</a>
+<strong><u></u></strong>
+           </p>
+
+           <hr />
+            <a href="#myPopu" data-rel="popup" data-position-to="window">
+    <img src="images/address.jpg" alt="Skaret View" style="width:200px;"></a>
+
+    <div data-role="popup" id="myPopu" data-overlay-theme="b">
+      <p>This is My Students!</p>
+      <a href="#p5" data-rel="back" class="ui-btn ui-corner-all ui-shadow ui-btn-a ui-icon-delete ui-btn-icon-notext ui-btn-right">Close</a><img src="images/address.jpg" style="width:800px;height:400px;" alt="Skaret View">
+		  </div><br /><hr />
+
+        </div>
+				<a href="#pageone" class ="st"  style=" border-radius: 2em; " data-role="button" data-icon="back" data-theme="g">Back</a>
+
+
+				</p>
+
+		  </div>
+
+	</div>
+
+<!--p2 manager word-->
+<div data-role="page" data-theme=""  classf="ui-body-w" align="center" id="p2"  onKeyPress="buzz.play()" style="
+    font-weight: bold;
+    color: brown  rgba(0, 0, 0, 0.4);
+    background-color: #030;
+	background:url(03-l.jpg) no-repeat center center fixed;
+    	-webkit-background-size: cover;
+  	-moz-background-size: cover;
+  	-o-background-size: cover;
+  	background-size: cover;
+  	overflow-x: hidden;
+      font-weight: bold      ;
+	  rgba(0, 0, 0, 0.4);
+	  color:#FFF;
+
+
+ ">
+		  <div data-role="header" data-position="inline">
+			  <img src="images/mw3.png" width="128" height="128" align="middle" class ="st"  />
+  </div>
+			<div data-role="content" class ="ui-body-w" data-theme="c" align="center">
+
+
+
+    <br>
+
+				<p>
+
+              <div data-role="collapsible" class="st" data-collapsed-theme="d" data-collapsed-icon="info" data-expanded-icon="gear" data-collapsed="false" >
+          <h3 class="ui-bar-e"  data-icon="info" align="center">   <br /></h3>
+
+                                      <p dir="rtl">
+
+الحمد لله والصلاة والسلام على من لا نبي بعده وبعد :      <br />
+
+
+
+
+                                      </p>
+
+
+           <hr />
+<b>
+الاستاذ مجيب  / مدير المدرسة
+<br>
+مدير المدرسة</b>
+
+        </div>
+				</p>
+				<a href="#"  data-rel="back"  class="st"   style=" border-radius: 0.1em; " data-role="button" data-icon="back" data-theme="h">رجوع  </a>
+
+		  </div>
+
+	</div>
+
+
+
+
+        <!--p3 about us-->
+       <div data-role="page" data-theme="h"  align="center" id="p3"  onKeyPress="buzz.play()" style="
+    font-weight: bold;
+    color: brown  rgba(0, 0, 0, 0.4);
+    background-color: #030;
+	background:url(03-l.jpg) no-repeat center center fixed;
+    	-webkit-background-size: cover;
+  	-moz-background-size: cover;
+  	-o-background-size: cover;
+  	background-size: cover;
+  	overflow-x: hidden;
+      font-weight: bold      ;
+	  rgba(0, 0, 0, 0.4);
+	  color:#FFF;
+
+
+ ">
+		  <div data-role="header" data-position="inline" >
+			  <img src="1-7.png" width="128" height="128" align="middle" />
+		  </div>
+		  <div data-role="content" align="center">
+
+
+
+    <br>
+                        <div data-role="collapsible" data-theme="d" data-collapsed-theme="d" data-collapsed-icon="info" data-expanded-icon="gear" data-collapsed="false" >
+          <h3 class="ui-bar-d"  data-icon="info" align="center">   كلمة الادارة  <br /></h3>
+
+                                      <p dir="rtl">
+                                    .
+
+
+
+
+                                      </p>
+
+
+           <hr />
+<b>
+الأستاذ / wa7d
+<br>
+مدير المدرسة</b>
+
+        </div>
+
+                <div data-role="collapsible" data-theme="b" data-collapsed-theme="g" data-collapsed-icon="info" data-expanded-icon="gear" data-collapsed="true" align="center">
+          <h3 class="ui-bar-b"  data-icon="info" align="center"> &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; نشأة المدرسة <br /></h3>
+
+    <p>
+
+نشأة المدرسة نشأة المدرسة نشأة المدرسة نشأة المدرسة نشأة المدرسة نشأة المدرسة نشأة المدرسة نشأة المدرسة نشأة المدرسة نشأة المدرسة نشأة المدرسة
+
+
+
+  </p>
+</div>
+
+
+
+
+
+
+
+        <div data-role="collapsible" data-theme="c" data-collapsed-theme="a" data-collapsed-icon="info" data-expanded-icon="gear" data-collapsed="true" >
+          <h3 class="ui-bar-c"  data-icon="info" align="right"> &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;  رؤيا المدرسة <br /></h3>
+
+
+    <p class="one" dir="rtl" align="right">
+
+
+
+  </p>
+</div>
+
+
+
+        <div dir="rtl" align="center" data-role="collapsible" data-theme="f" data-collapsed-theme="g" data-collapsed-icon="info" data-expanded-icon="gear" data-collapsed="true" >
+          <h3 class="ui-bar-f"  data-icon="info" align="right"> الأهداف &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp; <br /></h3>
+
+
+    <p class="one" dir="rtl" align="right">
+
+
+
+
+  </p>
+</div>
+
+
+
+
+        <div data-role="collapsible" data-theme="g" data-collapsed-theme="a" data-collapsed-icon="info" data-expanded-icon="gear" data-collapsed="true" >
+          <h3 class="ui-bar-g"  data-icon="info" align="right"> &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;  رسالة المدرسة <br /></h3>
+
+
+    <p class="one" dir="rtl" align="right">
+
+
+
+  </p>
+
+
+        </div>
+
+
+
+
+		  </div>
+
+  <a href="#" data-rel="back" rel='external' data-iconpos="notext" data-transition="none" data-role="button" data-icon="back" title="Home"></a>
+		</div>
+
+         <!--p5 labs-->
+
+		<div align="center"  clafss="ui-body-w" id="p5" onKeyPress="buzz.play()" data-role="page" data-theme=""  style="
+    font-weight: bold;
+    color: brown  rgba(0, 0, 0, 0.4);
+    background-color: #030;
+	background:url(03-l.jpg) no-repeat center center fixed;
+    	-webkit-background-size: cover;
+  	-moz-background-size: cover;
+  	-o-background-size: cover;
+  	background-size: cover;
+  	overflow-x: hidden;
+      font-weight: bold      ;
+	  rgba(0, 0, 0, 0.4);
+	  color:#FFF;
+
+
+ ">
+		  <div data-role="header" data-position="inline">
+			  <img src="images/g/section.png" width="128" height="128" align="middle" class ="st"  />
+		  </div>
+			<div data-role="content" class ="ui-body-w" data-theme="a" align="center">
+
+
+
+    <br>
+
+				<p>
+
+              <div data-role="collapsible"  class="st"  data-collapsed-theme="a" data-collapsed-icon="info" data-expanded-icon="gear" data-collapsed="true" >
+          <h3 class="ui-bar-e"  data-icon="info" align="right"> &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;   معمل الحاسب <br /></h3>
+
+
+<img src="images/icon/cpu4.png" height="200" width="100%" align="middle" alt="الحاسب" />
+
+
+
+هو أسلوب يهدف إلى استخدام وتنمية القدرات في علوم الحاسوب باستخدام الأسلوب النظري في العملية الدرا سية واستخدام الأسلوب العملي لكسب القدرات الحاسوبية وأيضا توفير الكادر الأفضل في الشرح للدروس النظرية والعملية ، وليس له علاقة الوسائط المتعددة ويهدف إلى :
+<br>
+<br><br>1 – خلق جو دراسي مرح بدلاً من إضاعة الأطفال والطلاب للوقت في الألعاب في الساحة أو وقت الحصص الفارغة وجعله نشاطا أكثر حيوية وانسجاما
+<br><br>2 – توفير أكثر من أسلوب شرح للدرس الواحد .
+<br><br>3 - التميز .. علما بأن الكثير من المدارس المجاورة لا يتوفر فيها الحاسب الآلي ..
+<br>
+
+
+		  </div>
+
+          <div data-role="collapsible"  class="st"  data-collapsed-theme="a" data-collapsed-icon="info" data-expanded-icon="gear" data-collapsed="true" >
+          <h3 class="ui-bar-a"  data-icon="info" align="right"> &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;   معمل الوسائط المتعددة <br /></h3>
+
+
+<img src="images/icon/media2.png" height="200" width="200" align="middle" alt="الحاسب" />
+
+
+
+ هو أسلوب يهدف إلى استخدام السمعيات والمرئيات في العملية الدراسية واستخدامه في الشرح للدروس العلمية والأدبية وليس له علاقة بالحاسب ويهدف إلى :
+<br>
+<br><br>1 – خلق جو دراسي مرح بدلا من إضاعة الأطفال والطلاب للوقت في الالعاب في الساحة أو وقت الحصص الفارغة وجعله نشاطا أكثر حيوية وانسجاما
+
+<br><br>2 – توفير أكثر من أسلوب شرح للدرس الواحد
+
+<br><br>3 - ربط أسلوب ( ملتيديديا ) بالأسلوب النظري والعملي .
+
+<br><br>4 – التميـــــــــز علما بأن الكثير من المدارس المجاورة لا يتوفر فيها هذا .
+
+
+
+		  </div>
+
+ <div data-role="collapsible"  class="st"  data-collapsed-theme="a" data-collapsed-icon="info" data-expanded-icon="gear" data-collapsed="true" >
+          <h3 class="ui-bar-e"  data-icon="info" align="right"> &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;   معمل العلـــوم  <br /></h3>
+
+
+<img src="images/icon/lab2.png" height="200" width="100%" align="middle" alt="الحاسب" />
+
+
+
+ ويعتبر الشرح العملي من أفضل الطرق لإيصال المعلومة للطالب خاصة في المواد العلمية ، ونظرا لهذا الأمر قمنا بتجهيز معمل حديث لمواد العلــوم والذي يهدف إلى :
+<br>
+<br><br>1-  إيصال المعلومة بشكل أدق وأوسع إلى ذهن الطالب
+
+<br><br>2 – توفير أكثر من أسلوب شرح للدرس الواحد
+
+<br><br>3 - وضع التكملة العملية للدروس العلمية والطبيعية (البيلوجية ) عن طريق المواد والمجسمات
+
+<br><br>4 - ربط أسلوب ( ملتيديديا ) بالأسلوب النظري والعملي
+
+<br><br>5 – التميـــــــــــــــــز علما بانه لا يوجد في الكثير من المدارس ، وخاصة بالجوار (منظقة السبعين
+
+		  </div>
+
+
+
+
+
+		<div data-role="collapsible"  class="st"  data-collapsed-theme="d" data-collapsed-icon="info" data-expanded-icon="gear" data-collapsed="true" >
+          <h3 class="ui-bar-a"  data-icon="info" align="center"> &nbsp; &nbsp; &nbsp;  &nbsp; &nbsp; &nbsp; &nbsp;  المرافق الدراسية <br /></h3>
+          <p>
+           <a href="#myPopup11" data-rel="popup" data-position-to="window">
+    <img src="images/p10.jpg" alt="Skaret View" style="width:200px;"></a>
+
+    <div data-role="popup" id="myPopup11" data-overlay-theme="b">
+      <p>This is My Students!</p>
+      <a href="#p5" data-rel="back" class="ui-btn ui-corner-all ui-shadow ui-btn-a ui-icon-delete ui-btn-icon-notext ui-btn-right">Close</a><img src="images/p10.jpg" style="width:800px;height:400px;" alt="Skaret View">
+		  </div><br /><hr />
+           <a href="#myPopup10" data-rel="popup" data-position-to="window">
+    <img src="images/p9.jpg" alt="Skaret View" style="width:200px;"></a>
+
+    <div data-role="popup" id="myPopup10" data-overlay-theme="b">
+      <p>This is My Students!</p>
+      <a href="#p5" data-rel="back" class="ui-btn ui-corner-all ui-shadow ui-btn-a ui-icon-delete ui-btn-icon-notext ui-btn-right">Close</a><img src="images/p9.jpg" style="width:800px;height:400px;" alt="Skaret View">
+		  </div><br /><hr />
+                        <a href="#myPopup12" data-rel="popup" data-position-to="window">
+    <img src="images/p12.jpg" alt="Skaret View" style="width:200px;"></a>
+
+    <div data-role="popup" id="myPopup12" data-overlay-theme="b">
+      <p>This is My Students!</p>
+      <a href="#p5" data-rel="back" class="ui-btn ui-corner-all ui-shadow ui-btn-a ui-icon-delete ui-btn-icon-notext ui-btn-right">Close</a><img src="images/p12.jpg" style="width:800px;height:400px;" alt="Skaret View">
+		  </div><br /><hr />
+          <a href="#myPopup" data-rel="popup" data-position-to="window">
+    <img src="images/p1.jpg" alt="Skaret View" style="width:200px;"></a>
+
+    <div data-role="popup" id="myPopup" data-overlay-theme="b">
+      <p>This is My Students!</p>
+      <a href="#p5" data-rel="back" class="ui-btn ui-corner-all ui-shadow ui-btn-a ui-icon-delete ui-btn-icon-notext ui-btn-right">Close</a><img src="images/p1.jpg" style="width:800px;height:400px;" alt="Skaret View">
+		  </div><br /><hr />
+
+
+          <a href="#myPopup1" data-rel="popup" data-position-to="window">
+    <img src="images/p2.jpg" alt="Skaret View" style="width:200px;"></a>
+
+    <div data-role="popup" id="myPopup1" data-overlay-theme="b">
+      <p>This is My Students!</p>
+      <a href="#p5" data-rel="back" class="ui-btn ui-corner-all ui-shadow ui-btn-a ui-icon-delete ui-btn-icon-notext ui-btn-right">Close</a><img src="images/p2.jpg" style="width:800px;height:400px;" alt="Skaret View">
+		  </div><br /><hr />
+
+          <a href="#myPopup2" data-rel="popup" data-position-to="window">
+    <img src="images/p3.jpg" alt="Skaret View" style="width:200px;"></a>
+
+    <div data-role="popup" id="myPopup2" data-overlay-theme="b">
+      <p>This is My Students!</p>
+      <a href="#p5" data-rel="back" class="ui-btn ui-corner-all ui-shadow ui-btn-a ui-icon-delete ui-btn-icon-notext ui-btn-right">Close</a><img src="images/p3.jpg" style="width:800px;height:400px;" alt="Skaret View">
+		  </div><br /><hr />
+
+          <a href="#myPopup3" data-rel="popup" data-position-to="window">
+    <img src="images/p4.jpg" alt="Skaret View" style="width:200px;"></a>
+
+    <div data-role="popup" id="myPopup3" data-overlay-theme="b">
+      <p>This is My Students!</p>
+      <a href="#p5" data-rel="back" class="ui-btn ui-corner-all ui-shadow ui-btn-a ui-icon-delete ui-btn-icon-notext ui-btn-right">Close</a><img src="images/p4.jpg" style="width:800px;height:400px;" alt="Skaret View">
+		  </div><br /><hr />
+
+                   <a href="#myPopup6" data-rel="popup" data-position-to="window">
+    <img src="images/p5.jpg" alt="Skaret View" style="width:200px;"></a>
+
+    <div data-role="popup" id="myPopup6" data-overlay-theme="b">
+      <p>This is My Students!</p>
+      <a href="#p5" data-rel="back" class="ui-btn ui-corner-all ui-shadow ui-btn-a ui-icon-delete ui-btn-icon-notext ui-btn-right">Close</a><img src="images/p5.jpg" style="width:800px;height:400px;" alt="Skaret View">
+		  </div><br /><hr />
+
+
+          <a href="#myPopup7" data-rel="popup" data-position-to="window">
+    <img src="images/p6.jpg" alt="Skaret View" style="width:200px;"></a>
+
+    <div data-role="popup" id="myPopup7" data-overlay-theme="b">
+      <p>This is My Students!</p>
+      <a href="#p5" data-rel="back" class="ui-btn ui-corner-all ui-shadow ui-btn-a ui-icon-delete ui-btn-icon-notext ui-btn-right">Close</a><img src="images/p6.jpg" style="width:800px;height:400px;" alt="Skaret View">
+		  </div><br /><hr />
+
+
+          <a href="#myPopup6" data-rel="popup" data-position-to="window">
+    <img src="images/p7.jpg" alt="Skaret View" style="width:200px;"></a>
+
+    <div data-role="popup" id="myPopup8" data-overlay-theme="b">
+      <p>This is My Students!</p>
+      <a href="#p5" data-rel="back" class="ui-btn ui-corner-all ui-shadow ui-btn-a ui-icon-delete ui-btn-icon-notext ui-btn-right">Close</a><img src="images/p7.jpg" style="width:800px;height:400px;" alt="Skaret View">
+		  </div><br /><hr />
+
+
+          <a href="#myPopup9" data-rel="popup" data-position-to="window">
+    <img src="images/p8.jpg" alt="Skaret View" style="width:200px;"></a>
+
+    <div data-role="popup" id="myPopup9" data-overlay-theme="b">
+      <p>This is My Students!</p>
+      <a href="#p5" data-rel="back" class="ui-btn ui-corner-all ui-shadow ui-btn-a ui-icon-delete ui-btn-icon-notext ui-btn-right">Close</a><img src="images/p8.jpg" style="width:800px;height:400px;" alt="Skaret View">
+		  </div><br /><hr />
+
+
+
+
+
+
+
+          <a href="#myPopup12" data-rel="popup" data-position-to="window">
+    <img src="images/p11.jpg" alt="Skaret View" style="width:200px;"></a>
+
+    <div data-role="popup" id="myPopup12" data-overlay-theme="b">
+      <p>This is My Students!</p>
+      <a href="#p5" data-rel="back" class="ui-btn ui-corner-all ui-shadow ui-btn-a ui-icon-delete ui-btn-icon-notext ui-btn-right">Close</a><img src="images/p11.jpg" style="width:800px;height:400px;" alt="Skaret View">
+		  </div><br /><hr />
+
+
+ <a href="#myPopup12" data-rel="popup" data-position-to="window">
+    <img src="images/p13.jpg" alt="Skaret View" style="width:200px;"></a>
+
+    <div data-role="popup" id="myPopup12" data-overlay-theme="b">
+      <p>This is My Students!</p>
+      <a href="#p5" data-rel="back" class="ui-btn ui-corner-all ui-shadow ui-btn-a ui-icon-delete ui-btn-icon-notext ui-btn-right">Close</a><img src="images/p13.jpg" style="width:800px;height:400px;" alt="Skaret View">
+		  </div><br /><hr />
+
+           </p>
+        </div>
+				</p>
+				<a href="#pageone" class="st" style=" border-radius: 2em; " data-role="button" data-icon="star" data-theme="d">رجوع للقائمة الرئيسية</a>
+
+		  </div>
+
+		</div>
+
+        <!--p8 not use-->
+
+  <div data-role="page" data-theme="" id="p8"  onkeypress="buzz.play()"  onload='document.form1.studentname.focus()' style="
+    font-weight: bold;
+    color: brown  rgba(0, 0, 0, 0.4);
+    background-color: #030;
+	background:url(03-l.jpg) no-repeat center center fixed;
+    	-webkit-background-size: cover;
+  	-moz-background-size: cover;
+  	-o-background-size: cover;
+  	background-size: cover;
+  	overflow-x: hidden;
+      font-weight: bold      ;
+	  rgba(0, 0, 0, 0.4);
+	  color:#FFF;
+
+
+ ">
+		    <div data-role="header" data-position="inline" align="center"  >         <br>
+ <img  src="1-7.png" data-position="fixed" width="200" height="120"alt="school"  class ="st" />
+   </div>
+
+
+			<div data-role="content" role="main"  data-theme="h" align="center" style="
+    font-weight: bold;
+    color: brown  rgba(0, 0, 0, 0.4);
+    background-color: #030;
+	background:url(03-l.jpg) no-repeat center center fixed;
+    	-webkit-background-size: cover;
+  	-moz-background-size: cover;
+  	-o-background-size: cover;
+  	background-size: cover;
+  	overflow-x: hidden;
+      font-weight: bold      ;
+	  rgba(0, 0, 0, 0.4);
+	  color:#FFF;
+
+
+ ">
+
+
+
+
+
+
+
+
+
+                    <div id="ask" class="no"  ></div>
+<div data-role="collapsible" class="st"  data-collapsed-icon="info" data-expanded-icon="home" data-collapsed="false"  data-icon="search">
+          <h4 data-collapsed-theme="h"  data-theme="h" >  دخول الطالب </h4>
+
+<form action="https://wa7dtechnology.com/sm/app/2b/login.php" method="POST" name="form1"  id="contactt"
+data-transition = "pop" data-direction ="reverse " data-ajax="false" >
+
+
+
+
+					<div  class="sst" align="center"  data-role="fieldcontain"  style=" opacity: 1.5; filter: alpha(opacity=150);"  data-theme="c">
+
+						<a data-role="button" data-theme="h" style="   width:90%"><strong>رقم الطالب:</strong></a>
+                        <span id="sprytextfield3" >
+
+                    <input type="text"  class="st"  style=" border-radius: 15px 50px; width:80%" placeholder="write Student Number"  style=" border-radius: 2em;" id="studentname" name="studentname"  value="" size="10"  />
+                     <span class="textfieldRequiredMsg"> ادخل الرقم.</span><span class="textfieldInvalidFormatMsg">ارقام فقط.</span><span class="textfieldMinCharsMsg">.</span><span class="textfieldMaxCharsMsg">.6 خانات على الاقل</span></span>
+                    </div>
+                          <br />   <!-- <br />
+                	<div class="ui-bar-e st" data-role="fieldcontain">
+Put Ur Stuednt Number
+					</div>
+                              <br />  -->
+	<div class="ui-body ui-body-b">
+                    				<div id="go"  data-theme="e">
+
+						<fieldset class="ui-grid-a">
+							<button type="submit" style="  border: 1px solid black; border-radius: 0.5em" id ="submit" data-theme="h"  onClick="showAndroidToast('يرجى الانتظار!')"  class="show-page-loading-msg"  data-textonly="true" data-textvisible="true" data-msgtext="يرجى الانتظار"  data-iconpos="right">دخول</button>
+					      </fieldset> 	<fieldset class="ui-grid-b">
+
+ <a href="#"  data-rel="back" data-theme="a" class="st"  style="  border: 1px solid black; border-radius:0.5em;  " data-role="button" data-icon="back"> Back  </a>
+					    </fieldset>
+                        </div>    <br />
+					</div>
+</form>
+                </div>
+
+
+
+
+
+            </div>
+
+		</div>
+
+
+                <!--news-->
+
+
+
+                        <!--about Me Designer-->
+
+        <div data-role="page" data-theme="" clazss="ui-body-w" align="center" id="1g"  onkeypress="buzz.play()" style="
+    font-weight: bold;
+    color: brown  rgba(0, 0, 0, 0.4);
+    background-color: #030;
+	background:url(03-l.jpg) no-repeat center center fixed;
+    	-webkit-background-size: cover;
+  	-moz-background-size: cover;
+  	-o-background-size: cover;
+  	background-size: cover;
+  	overflow-x: hidden;
+      font-weight: bold      ;
+	  rgba(0, 0, 0, 0.4);
+	  color:#FFF;
+
+
+ ">
+		  <div data-role="header" data-position="inline">
+			  <img src="222.png" width="128" height="128" align="middle" class ="st"  />
+		  </div>
+			<div data-role="content" class ="ui-body-w" data-theme="c" align="center">
+
+
+
+    <br>
+
+				<p>
+
+              <div data-role="collapsible"  class="st"  data-theme="g" data-collapsed-icon="info" data-expanded-icon="gear" data-collapsed="false" >
+
+          <h3 class="ui-bar-i"  data-icon="info" align="center">      تعريف البرنامج <br /></h3>
+          <p dir="rtl"> يهدف البرنامج لايصال اكبر قدر ممكن للوالدين او ولي الامر المعلومات المتجددة بشكل يومي <br>
+          وقم تم تقسيم البرنامج لخمس اقسام خاصه بالطالب <br>
+
+            <br>    1 - قسم بيانات الطالب
+                <br>2 - قسم الدرجات والسلوكيات
+            <br>    3 - قسم الأشعارات
+             <br>   4 - قسم التواصل الشخصي
+                <br>5 -  قسم التواصل الأجتماعي
+
+
+             </p>
+        </div>
+
+        <div data-role="collapsible"  class="st"  data-collapsed-theme="g" data-collapsed-icon="info" data-expanded-icon="gear" data-collapsed="false" >
+
+          <h3 class="ui-bar-g"  data-icon="info" align="center">    حقوق التصميم والبرمجه <br /></h3>
+          <p dir="rtl">تم تصميم البرنامج المهندس / طه احمد الفقية <br>
+          للتواصل :<br>
+          جوال : 774883551<br>
+          جوال : 734313702<br>
+          Email: tahasayf@gmail.com
+          <br>حقوق البرمجه والتصميم والنشر محفوظه لدى واحد جروب <hr />
+          			  <img src="222.png" width="128" height="128" align="middle" />
+
+             </p>
+        </div>
+				</p>
+
+				<a href="#pageone" data-role="button" style=" border-radius: 2em; " data-icon="star" data-theme="g">رجوع للقائمة الرئيسية</a>
+
+		  </div>
+
+		</div>
+
+        <div data-role="page" data-theme="a" id="t1" style="
+    font-weight: bold;
+    color: brown  rgba(0, 0, 0, 0.4);
+    background-color: #030;
+	background:url(03-l.jpg) no-repeat center center fixed;
+    	-webkit-background-size: cover;
+  	-moz-background-size: cover;
+  	-o-background-size: cover;
+  	background-size: cover;
+  	overflow-x: hidden;
+      font-weight: bold      ;
+	  rgba(0, 0, 0, 0.4);
+	  color:#FFF;
+
+
+ ">
+			<div data-role="header" data-position="inline">
+				<h1> Teacher</h1>
+				<div data-role="navbar">
+
+				</div>
+			</div>
+			<div data-role="content" class ="ui-body-w" data-theme="a" align="center" dir="rtl"  onMouseDown="buzz.play()"
+				<a href="#" data-role="button" data-theme="a" data-icon="search"  class="st" >   ..<img src="http://hitwebcounter.com/counter/counter.php?page=6501317&style=0019&nbdigits=7&type=page&initCount=100" title="." Alt="."  width="100"   border="0" > </a>
+
+                				<div data-role="footer" class="st"  data-theme="e">
+
+ <img  src="templatemo_logo.png" data-position="fixed" width="200" height="120"alt="school" class ="st"  />
+                           <!-- hitwebcounter Code START -->
+
+
+ </div>
+			<!--
+
+
+				<p>
+
+<div data-role="collapsible"  class="st"  data-collapsed-theme="a" data-collapsed-icon="info" data-expanded-icon="gear" data-collapsed="true" >
+          <h3 class="ui-bar-a"  data-icon="info"> تعليمات تسجيل الدخول .
+          		<img src="images/gif/39.gif" />
+</h3>
+            <p dir="rtl" align="right">1- قم بالضغط على تسجيل الدخول للمعلم <br>
+          2 - قم بضغظ تسجيل الدخول<br>
+          3-اكتب الايميل بالخانه الايميل وايضا اكتب كلمة المرور في كلمه المرور <br>
+          4-اضغط تسجيل الدخول
+           </p>
+</div>
+				</p>   -->
+
+                				<div data-role="footer" data-theme="e" id="ask">
+
+
+
+<div data-role="collapsible" data-collapsed-icon="info" class="st" data-expanded-icon="search" data-collapsed="false"  data-icon="search">
+          <h3 data-collapsed-theme="f" data-theme="a" >  Teacher Login </h3>
+
+<form action="http://sroh0majd.com/teacher/login.php" method="POST" name="form5" data-transition = "pop" data-direction ="reverse "
+ onsubmit="checkInternet()" data-ajax="true" >
+
+
+   				  <div data-role="footer" data-theme="e" dir="rtl">
+
+					<div class="ui-bar-a" data-role="fieldcontain"  data-theme="c">
+
+						<label for="name" class="st"  style=" border-radius: 15px 50px; width:90%; color:#000"><strong>Teacher Number:</strong></label>
+                         <span id="sprytextfield4">
+
+                    <input type="text"  class="st"  style=" border-radius: 2em; width:90%" placeholder="Write"  style=" border-radius: 2em;" id="adminname" name="adminname"  value="" size="10"  />
+                     <span class="textfieldRequiredMsg"> Required.</span><span class="textfieldInvalidFormatMsg">Invalid format.</span><span class="textfieldMinCharsMsg">.</span><span class="textfieldMaxCharsMsg">.</span></span>
+
+
+
+
+
+
+					</div>
+
+
+</div>
+	<div class="ui-body ui-body-b">
+                    				<div  id="go2"  data-theme="e">
+
+						<fieldset class="ui-grid-a">
+							<button type="submit" data-theme="d"  onClick="showAndroidToast2('يرجى الانتظار!')"  class="show-page-loading-msg"  data-textonly="true" data-textvisible="true" data-msgtext="يرجى الانتظار" data-icon="arrow-r" data-iconpos="right">Login</button>
+					    </fieldset>
+                        </div>
+					</div>
+</form>
+                </div>
+			</div>
+
+            	<a href="#pageone" data-theme="c" style=" border-radius: 2em; " class="st"  data-role="button" data-icon="back">
+
+                 Back  </a>
+            </div>
+
+		</div>
+<div data-role="page" data-theme="a" id="4gt">
+			<div data-role="header" data-position="inline">
+				<h1>المدرسة موبايــــل</h1>
+
+</div>
+			<div data-role="content" class ="ui-body-w" data-theme="c" align="center">
+
+                     <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+
+	<div class="col col_23">
+        <h2>تسجيل الدخول للابوين </h2>
+        <h2>تسجيل الدخول خاطــــئ </h2>
+
+    	</div><br />
+
+
+
+               <div data-role="collapsible" data-collapsed-icon="info" data-expanded-icon="search" data-collapsed="false"  data-icon="search">
+          <h3 data-collapsed-theme="f" data-theme="d" >  استعاده البيانات  </h3>
+                <p>
+                <form action="http://sroh0majd.com/2a/4gt.php" method="post" name="form1" id="form1">
+              <table align="center" dir="rtl">
+                <tr valign="baseline">
+                  <td nowrap="nowrap" align="center"><strong>الاسم</strong></td>
+                  <td><input type="text" name="s_name" value="" size="20" /></td>
+                </tr>
+                <tr valign="baseline">
+                  <td nowrap="nowrap" align="center"><strong>الهاتف</strong></td>
+                  <td><input type="text" name="s_phone" value="0" size="20"  /></td>
+                </tr>
+                <tr valign="baseline">
+                  <td nowrap="nowrap" align="center"><strong>الصف</strong></td>
+                  <td><select name="s_class">
+                  <option value="A" <?php if (!(strcmp("A", ""))) {echo "SELECTED";} ?>>الاول</option>
+                  <option value="B" <?php if (!(strcmp("B", ""))) {echo "SELECTED";} ?>>الصف الثاني </option>
+                  <option value="C" <?php if (!(strcmp("C", ""))) {echo "SELECTED";} ?>>الصف الثالث</option>
+                  <option value="D" <?php if (!(strcmp("D", ""))) {echo "SELECTED";} ?>>الصف الرابع </option>
+                  <option value="E" <?php if (!(strcmp("E", ""))) {echo "SELECTED";} ?>>الصف الخامس</option>
+                  <option value="F" <?php if (!(strcmp("F", ""))) {echo "SELECTED";} ?>>الصف السادس</option>
+                  <option value="G" <?php if (!(strcmp("G", ""))) {echo "SELECTED";} ?>>الصف السابع </option>
+                  <option value="H" <?php if (!(strcmp("H", ""))) {echo "SELECTED";} ?>>الصف الثامن</option>
+                  <option value="I" <?php if (!(strcmp("I", ""))) {echo "SELECTED";} ?>>الصف التاسع </option>
+                  <option value="J" <?php if (!(strcmp("J", ""))) {echo "SELECTED";} ?>>الصف العاشر </option>
+                  <option value="K" <?php if (!(strcmp("K", ""))) {echo "SELECTED";} ?>>الصف الحادي عسر </option>
+                  <option value="L" <?php if (!(strcmp("L", ""))) {echo "SELECTED";} ?>>الصف الثاني عشر </option>
+                </select></td>
+                </tr>
+                <tr valign="baseline">
+                  <td nowrap="nowrap" align="center">&nbsp;</td>
+                  <td><input type="submit" class="submit_btn float_r"  value="استعاده" /></td>
+                </tr>
+              </table>
+              <input type="hidden" name="lst_pass" value="" />
+              <input type="hidden" name="f_date" value="" />
+              <input type="hidden" name="MM_insert" value="form1" />
+            </form>
+            </p>                           </div>
+
+                                                     </div>			</div>
+
+                                                      <script language="javascript" type="text/javascript">
+$("button#submit").click(function(){
+if( $("#studentname").val() == "")
+$("div#ask").html('	<a href="#" data-role="button" data-theme="a" data-icon="search">قم بأدخال الرقم التسلسلي </a>');
+else
+$.post($("#contactt").attr("action"),
+$("#contactt :input").serializeArray(),
+function(data){
+$("div#ask").html(data);
+});
+$("#contactt").submit(function(){
+return false;
+});
+//$("#contactt").hide(function(){
+
+return false;
+});
+});
+</script>
+                                                     <script>
+$(document).on( "click", ".show-page-loading-msg", function() {
+  var $this = $( this ),
+  theme = $this.jqmData( "theme" ) || $.mobile.loader.prototype.options.theme,
+  msgText = $this.jqmData( "msgtext" ) || $.mobile.loader.prototype.options.text,
+  textVisible = $this.jqmData( "textvisible" ) || $.mobile.loader.prototype.options.textVisible,
+  textonly = !!$this.jqmData( "textonly" );
+  html = $this.jqmData( "html" ) || "";
+$.mobile.loading( 'show', {
+  text: msgText,
+  delay: 15000,
+  textVisible: textVisible,
+  theme: theme,
+  textonly: textonly,
+  html: html
+  });
+})
+.on( "click", ".hide-page-loading-msg", function() {
+  $.mobile.loading( "hide" );
+});
+
+var sprytextfield3 = new Spry.Widget.ValidationTextField("sprytextfield3", "integer", {validateOn:["blur"], minChars:4, maxChars:9, useCharacterMasking:true});
+var sprytextfield4 = new Spry.Widget.ValidationTextField("sprytextfield4", "integer", {validateOn:["blur"], minChars:4, maxChars:9, useCharacterMasking:true});
+
+</script>
+
+</body>
+</html>
